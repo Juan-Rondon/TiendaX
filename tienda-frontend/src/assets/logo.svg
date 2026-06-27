@@ -1,0 +1,49 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bagBody" x1="28" y1="20" x2="101" y2="111" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DDEBFF" />
+      <stop offset="0.42" stop-color="#8BB8F4" />
+      <stop offset="1" stop-color="#F5D6A7" />
+    </linearGradient>
+    <linearGradient id="bagSide" x1="84" y1="35" x2="108" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5D8DE4" stop-opacity="0.8" />
+      <stop offset="1" stop-color="#C99A5B" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="handle" x1="43" y1="17" x2="86" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FBFF" />
+      <stop offset="1" stop-color="#BFD6F6" />
+    </linearGradient>
+    <radialGradient id="shine" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(45 37) rotate(54.4623) scale(54.1202 36.6878)">
+      <stop stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="0.52" stop-color="#FFFFFF" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <filter id="shadow" x="10" y="12" width="108" height="108" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#0F172A" flood-opacity="0.25" />
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#FFFFFF" flood-opacity="0.28" />
+    </filter>
+    <filter id="innerSoft" x="23" y="29" width="82" height="82" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.5" />
+    </filter>
+  </defs>
+
+  <ellipse cx="64" cy="107" rx="35" ry="9" fill="#0F172A" opacity="0.16" />
+
+  <g filter="url(#shadow)">
+    <path d="M31.5 45.5C32.1 37.7 38.62 31.7 46.45 31.7H81.55C89.38 31.7 95.9 37.7 96.5 45.5L100.05 92.1C100.76 101.42 93.39 109.4 84.04 109.4H43.96C34.61 109.4 27.24 101.42 27.95 92.1L31.5 45.5Z" fill="url(#bagBody)" />
+    <path d="M83.2 31.95C90.35 32.73 95.94 38.46 96.5 45.5L100.05 92.1C100.69 100.53 94.73 107.83 86.55 109.15L83.2 31.95Z" fill="url(#bagSide)" opacity="0.72" />
+    <path d="M31.5 45.5C32.1 37.7 38.62 31.7 46.45 31.7H81.55C89.38 31.7 95.9 37.7 96.5 45.5L100.05 92.1C100.76 101.42 93.39 109.4 84.04 109.4H43.96C34.61 109.4 27.24 101.42 27.95 92.1L31.5 45.5Z" fill="url(#shine)" />
+    <path d="M32.8 45.6C33.35 38.47 39.31 33 46.45 33H81.55C88.69 33 94.65 38.47 95.2 45.6L98.75 92.2C99.4 100.76 92.62 108.1 84.04 108.1H43.96C35.38 108.1 28.6 100.76 29.25 92.2L32.8 45.6Z" stroke="white" stroke-opacity="0.5" stroke-width="2.6" />
+  </g>
+
+  <path d="M45 43V35.2C45 24.71 53.51 16.2 64 16.2C74.49 16.2 83 24.71 83 35.2V43" stroke="url(#handle)" stroke-width="8" stroke-linecap="round" />
+  <path d="M45 43V35.2C45 24.71 53.51 16.2 64 16.2C74.49 16.2 83 24.71 83 35.2V43" stroke="#20324D" stroke-opacity="0.16" stroke-width="2" stroke-linecap="round" />
+
+  <g filter="url(#innerSoft)">
+    <path d="M51 68.5C51 76.4 56.82 82.4 64 82.4C71.18 82.4 77 76.4 77 68.5" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+    <path d="M51 68.5C51 76.4 56.82 82.4 64 82.4C71.18 82.4 77 76.4 77 68.5" stroke="#FDECC9" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  <circle cx="46" cy="46" r="3" fill="#FFFFFF" opacity="0.55" />
+  <circle cx="82" cy="46" r="3" fill="#FFFFFF" opacity="0.45" />
+</svg>
